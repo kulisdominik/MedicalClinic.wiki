@@ -8,3 +8,5 @@ https://docs.microsoft.com/en-us/microsoft-desktop-optimization-pack/appv-v5/run
 https://en.wikipedia.org/wiki/Overengineering
 https://en.wikipedia.org/wiki/Scope_creep
 
+https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/validation
+
